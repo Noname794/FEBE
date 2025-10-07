@@ -1,0 +1,137 @@
+.checkout-container {
+  max-width: 500px;
+  margin: auto;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+
+.checkout-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.back-btn {
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.checkout-tabs {
+  display: flex;
+  margin: 15px 0;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 8px;
+  border-bottom: 2px solid #ccc;
+}
+
+.tab.active {
+  border-bottom: 2px solid red;
+  font-weight: bold;
+  color: red;
+}
+
+.product-card {
+  display: flex;
+  gap: 10px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.product-img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.product-info p {
+  margin: 3px 0;
+}
+
+.price {
+  color: red;
+  font-weight: bold;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+  font-size: 12px;
+}
+
+.section {
+  margin: 15px 0;
+  background: #fff;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.info-box {
+  font-size: 14px;
+}
+
+.delivery-method label {
+  margin-right: 20px;
+}
+
+.form-group {
+  margin: 10px 0;
+}
+
+.form-group select,
+textarea {
+  width: 100%;
+  padding: 6px;
+  margin-top: 5px;
+}
+
+.checkout-footer {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.btn-primary {
+  background: red;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.tag {
+  background: pink;
+  padding: 2px 5px;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+.summary-list {
+  list-style: none;
+  padding: 0;
+}
+
+.summary-list li {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px 0;
+}
+
+.total {
+  margin-top: 10px;
+  font-size: 16px;
+  color: red;
+  font-weight: bold;
+}
+
+.discount {
+  font-size: 12px;
+  color: gray;
+}
